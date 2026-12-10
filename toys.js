@@ -1,24 +1,29 @@
 /*
-  Gefen Toys — toy list
-  ----------------------
-  To add a toy:
-    1. Put its picture in the  images/  folder  (e.g. images/blue-dino.jpg)
-       Optional: a smaller copy in images/thumbs/ with the same name loads faster.
-    2. Add a new line to the list below, like:
-         { name: "Blue Dino", category: "Squishy", image: "images/blue-dino.jpg" },
+  גפן טויז — רשימת הצעצועים
+  --------------------------
+  כדי להוסיף צעצוע:
+    1. שימו את התמונה בתיקייה  images/  (למשל images/blue-dino.jpg)
+       לא חובה: עותק קטן באותו שם בתיקייה images/thumbs/ ייטען מהר יותר.
+    2. הוסיפו שורה לרשימה למטה, למשל:
+         { name: "דינו כחול", category: "סקווישי", image: "images/blue-dino.jpg", price: 12 },
 
-  Categories must be one of the names in CATEGORIES.
+  price = המחיר בשקלים (מספר בלבד). צעצוע בלי מחיר? פשוט משמיטים את price.
+  הקטגוריה חייבת להיות אחת מהשמות ב-CATEGORIES.
+  כל תמונה מופיעה פעם אחת בלבד (היא משמשת גם כמזהה של הצעצוע בסל).
 */
 
-const CATEGORIES = ["Squishy", "Fidgets", "Pop It", "Dumplings"];
+// מתנה: הפתעה ושקית מעוצבת בהזמנה מהסכום הזה ומעלה (בשקלים)
+const GIFT_THRESHOLD = 20;
+
+const CATEGORIES = ["סקווישי", "פידג'טים", "פופ איט", "כופתאות (סקווישי)"];
 
 const TOYS = [
-  { name: "Mystery Shark Dumpling", category: "Dumplings", image: "images/mystery-shark-dumpling.jpg" },
-  { name: "Orbeez Chicken",         category: "Squishy",   image: "images/orbeez-chicken.jpg" },
-  { name: "Milk Bun Bear (Cream)",  category: "Squishy",   image: "images/milk-bun-bear-cream.jpg" },
-  { name: "Milk Bun Bear (Cow)",    category: "Squishy",   image: "images/milk-bun-bear-cow.jpg" },
-  { name: "Sparkle Unicorn",        category: "Squishy",   image: "images/sparkle-unicorn.jpg" },
-  { name: "Happy Cookie",           category: "Squishy",   image: "images/happy-cookie.jpg" },
-  { name: "Rainbow Spring",         category: "Fidgets",   image: "images/rainbow-spring.jpg" },
-  { name: "Pop-Up Buddy",           category: "Fidgets",   image: "images/pop-up-buddy.jpg" },
+  { name: "כופתת הפתעה כריש",   category: "כופתאות (סקווישי)", image: "images/mystery-shark-dumpling.jpg", price: 15 },
+  { name: "תרנגולת אורביז",     category: "סקווישי",           image: "images/orbeez-chicken.jpg", price: 12 },
+  { name: "לחמניית דובי (קרם)", category: "סקווישי",           image: "images/milk-bun-bear-cream.jpg", price: 17 },
+  { name: "לחמניית דובי (פרה)", category: "סקווישי",           image: "images/milk-bun-bear-cow.jpg", price: 17 },
+  { name: "חד־קרן נוצץ",        category: "סקווישי",           image: "images/sparkle-unicorn.jpg", price: 10 },
+  { name: "עוגייה שמחה",        category: "סקווישי",           image: "images/happy-cookie.jpg", price: 10 },
+  { name: "קפיץ קשת",           category: "פידג'טים",          image: "images/rainbow-spring.jpg", price: 2 },
+  { name: "קפצוני מצחיק",       category: "פידג'טים",          image: "images/pop-up-buddy.jpg", price: 2 },
 ];

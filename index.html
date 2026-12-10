@@ -1,76 +1,222 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="he" dir="rtl">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Gefen Toys</title>
-  <meta name="description" content="Gefen Toys — squishies, fidgets, pop its and dumplings!">
-  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🧸</text></svg>">
+  <title>גפן טויז</title>
+  <meta name="description" content="גפן טויז — סקווישי, פידג'טים, פופ איט וכופתאות מתוקות!">
+  <meta name="theme-color" content="#fde8f1">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'><path fill='%23f48fb8' d='M12 20.5C6 16.5 2.5 13 2.5 8.8 2.5 6 4.6 4 7.2 4c2 0 3.7 1.2 4.8 3 1.1-1.8 2.8-3 4.8-3 2.6 0 4.7 2 4.7 4.8 0 4.2-3.5 7.7-9.5 11.7z'/></svg>">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@500;700;800&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Rubik:wght@400;500;700&family=Varela+Round&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
+  <!-- Hand-drawn icon sprite -->
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+    <defs>
+      <symbol id="i-heart" viewBox="0 0 24 24">
+        <path fill="currentColor" d="M12 20.5C6 16.5 2.5 13 2.5 8.8 2.5 6 4.6 4 7.2 4c2 0 3.7 1.2 4.8 3 1.1-1.8 2.8-3 4.8-3 2.6 0 4.7 2 4.7 4.8 0 4.2-3.5 7.7-9.5 11.7z"/>
+        <path fill="#fff" opacity=".55" d="M6.4 7.2c.9-.9 2.2-.9 2.9-.2-.9.2-1.8.8-2.3 1.7-.4-.4-.8-1-.6-1.5z"/>
+      </symbol>
+      <symbol id="i-rainbow" viewBox="0 0 48 30">
+        <g fill="none" stroke-width="3.6" stroke-linecap="round">
+          <path d="M5 25a19 19 0 0 1 38 0" stroke="#f7a3c6"/>
+          <path d="M9 25a15 15 0 0 1 30 0" stroke="#f9c29f"/>
+          <path d="M13 25a11 11 0 0 1 22 0" stroke="#a6e3c8"/>
+          <path d="M17 25a7 7 0 0 1 14 0" stroke="#a9d3f7"/>
+        </g>
+        <g fill="#fff" stroke="#e7def5" stroke-width="1">
+          <path d="M1.5 27.5a3.2 3.2 0 0 1 3-4 3.6 3.6 0 0 1 6.5 1 2.6 2.6 0 0 1 .5 3z"/>
+          <path d="M36.5 27.5a3.2 3.2 0 0 1 3-4 3.6 3.6 0 0 1 6.5 1 2.6 2.6 0 0 1 .5 3z"/>
+        </g>
+      </symbol>
+      <symbol id="i-unicorn" viewBox="0 0 64 64">
+        <g stroke="#5b4a78" stroke-width="2" stroke-linejoin="round">
+          <circle cx="22" cy="22" r="6.5" fill="#a6e3c8"/>
+          <circle cx="15.5" cy="31" r="6.5" fill="#c7b2f5"/>
+          <circle cx="14.5" cy="41" r="6.5" fill="#a9d3f7"/>
+          <circle cx="19" cy="50" r="6.5" fill="#f7a3c6"/>
+          <path d="M21 27 18.5 12.5 29 21z" fill="#fff"/>
+          <circle cx="31" cy="36" r="15.5" fill="#fff"/>
+          <ellipse cx="41" cy="44.5" rx="10.5" ry="8" fill="#ffe3ee"/>
+          <path d="M28 22 36 19.5 41 3.5z" fill="#ffe7a0"/>
+        </g>
+        <g fill="none" stroke="#5b4a78" stroke-width="1.6" stroke-linecap="round">
+          <path d="M31.5 16.5l5-1.6M33.2 11.4l4.4-1.4"/>
+          <path d="M26.5 33q3 3 6 0" stroke-width="2"/>
+        </g>
+        <circle cx="25.5" cy="40" r="3" fill="#f7a3c6" opacity=".7"/>
+        <circle cx="39" cy="44" r="1.4" fill="#5b4a78"/>
+        <circle cx="45" cy="43" r="1.4" fill="#5b4a78"/>
+      </symbol>
+      <symbol id="i-sparkle" viewBox="0 0 24 24">
+        <path fill="currentColor" d="M12 2c.9 6.2 3.3 8.9 10 10-6.7 1.1-9.1 3.8-10 10-.9-6.2-3.3-8.9-10-10 6.7-1.1 9.1-3.8 10-10z"/>
+      </symbol>
+      <symbol id="i-bubbles" viewBox="0 0 24 24">
+        <g fill="none" stroke="currentColor" stroke-width="2"><circle cx="9" cy="14" r="6"/><circle cx="17.5" cy="7" r="3.5"/><circle cx="19" cy="17" r="2"/></g>
+        <path d="M6.2 12.2a3 3 0 0 1 2.6-2" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/>
+      </symbol>
+      <symbol id="i-dumpling" viewBox="0 0 24 24">
+        <path d="M2.5 16.5C2.5 10 7 6.5 12 6.5s9.5 3.5 9.5 10z" fill="currentColor" opacity=".35"/>
+        <path d="M2.5 16.5C2.5 10 7 6.5 12 6.5s9.5 3.5 9.5 10zM8 7.6l1 2.4M12 6.5v2.6M16 7.6l-1 2.4" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/>
+        <path d="M10 13.2q2 1.6 4 0" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/>
+      </symbol>
+      <symbol id="i-cart" viewBox="0 0 24 24">
+        <path d="M2.5 4h2.6l2.3 10.4a1.8 1.8 0 0 0 1.8 1.4h8a1.8 1.8 0 0 0 1.7-1.3L21 7.5H6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+        <circle cx="9.8" cy="19.8" r="1.6" fill="currentColor"/><circle cx="17" cy="19.8" r="1.6" fill="currentColor"/>
+        <path d="M13.4 13.3c-2.2-1.4-3.2-2.4-3.2-3.6 0-.8.6-1.4 1.4-1.4.7 0 1.4.4 1.8 1.1.4-.7 1.1-1.1 1.8-1.1.8 0 1.4.6 1.4 1.4 0 1.2-1 2.2-3.2 3.6z" fill="#f48fb8"/>
+      </symbol>
+      <symbol id="i-close" viewBox="0 0 24 24">
+        <path d="M6 6l12 12M18 6 6 18" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/>
+      </symbol>
+      <symbol id="i-trash" viewBox="0 0 24 24">
+        <path d="M4 7h16M9.5 7V4.8h5V7M6.5 7l1 12.2h9L17.5 7" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+      </symbol>
+      <symbol id="i-gift" viewBox="0 0 24 24">
+        <rect x="3.5" y="10" width="17" height="10.5" rx="2" fill="#ffdbe9" stroke="#5b4a78" stroke-width="1.6"/>
+        <rect x="2.5" y="7" width="19" height="4" rx="1.4" fill="#ebe0ff" stroke="#5b4a78" stroke-width="1.6"/>
+        <path d="M12 7v13.5" stroke="#b79cf2" stroke-width="2.6"/>
+        <path d="M12 7C9.5 3 6 3.6 6.6 5.6 7 7 10 7 12 7zM12 7c2.5-4 6-3.4 5.4-1.4C17 7 14 7 12 7z" fill="#f7a3c6" stroke="#5b4a78" stroke-width="1.4" stroke-linejoin="round"/>
+      </symbol>
+      <symbol id="i-cash" viewBox="0 0 24 24">
+        <rect x="2.5" y="6" width="19" height="12" rx="2.5" fill="#d3f5e7" stroke="#5b4a78" stroke-width="1.6"/>
+        <circle cx="12" cy="12" r="2.8" fill="#fff" stroke="#5b4a78" stroke-width="1.4"/>
+        <circle cx="6" cy="12" r="1" fill="#5b4a78"/><circle cx="18" cy="12" r="1" fill="#5b4a78"/>
+      </symbol>
+    </defs>
+  </svg>
+
+  <button class="cart-fab" id="cart-btn" type="button" aria-label="הסל שלי">
+    <svg class="ico"><use href="#i-cart"/></svg>
+    <span class="cart-count" id="cart-count" hidden>0</span>
+  </button>
+
   <header class="hero">
-    <h1 class="logo">
-      <span>G</span><span>e</span><span>f</span><span>e</span><span>n</span>
-      <span class="logo-word">Toys</span>
-    </h1>
-    <p class="tagline">Squishy, squeezy, poppy, fun! 🌈</p>
+    <svg class="hero-heart heart-a" aria-hidden="true"><use href="#i-heart"/></svg>
+    <svg class="hero-heart heart-b" aria-hidden="true"><use href="#i-heart"/></svg>
+    <svg class="hero-sparkle" aria-hidden="true"><use href="#i-sparkle"/></svg>
+    <div class="brand">
+      <svg class="hero-unicorn" aria-hidden="true"><use href="#i-unicorn"/></svg>
+      <h1 class="logo"><span class="logo-a">גפן</span> <span class="logo-b">טויז</span></h1>
+    </div>
+    <p class="tagline">צעצועים מתוקים לילדים מתוקים</p>
+    <svg class="hero-rainbow" aria-hidden="true"><use href="#i-rainbow"/></svg>
   </header>
 
   <main>
-    <nav class="filters" id="filters" aria-label="Toy categories"></nav>
+    <aside class="gift-banner" aria-label="מבצע">
+      <svg class="gb-unicorn" aria-hidden="true"><use href="#i-unicorn"/></svg>
+      <p>על כל רכישה מעל <b class="gift-amt">20 ₪</b> – הפתעה ושקית מעוצבת במתנה! 🎁</p>
+      <svg class="gb-rainbow" aria-hidden="true"><use href="#i-rainbow"/></svg>
+      <svg class="gb-heart gb-heart-a" aria-hidden="true"><use href="#i-heart"/></svg>
+      <svg class="gb-heart gb-heart-b" aria-hidden="true"><use href="#i-heart"/></svg>
+    </aside>
+
+    <nav class="filters" id="filters" aria-label="קטגוריות"></nav>
 
     <section class="grid" id="grid" aria-live="polite"></section>
-    <p class="empty" id="empty" hidden>New toys coming soon! 🎁</p>
+    <div class="empty" id="empty" hidden>
+      <svg class="empty-rainbow" aria-hidden="true"><use href="#i-rainbow"/></svg>
+      <p>צעצועים חדשים בדרך!</p>
+    </div>
 
     <section class="contact" id="contact">
-      <h2>Want a toy? Send us a message! 💌</h2>
-      <form id="form" novalidate>
-        <input type="hidden" name="access_key" value="b0796e2b-578b-4fe0-8b1f-9e3f6c1a83e4">
-        <input type="hidden" name="subject" value="New message from Gefen Toys website">
-        <input type="hidden" name="from_name" value="Gefen Toys website">
-        <input type="checkbox" name="botcheck" class="hp" tabindex="-1" autocomplete="off">
+      <div class="contact-head">
+        <svg class="ico-heart" aria-hidden="true"><use href="#i-heart"/></svg>
+        <h2>רוצים להזמין?</h2>
+        <svg class="ico-heart" aria-hidden="true"><use href="#i-heart"/></svg>
+      </div>
+      <p class="contact-sub">השאירו פרטים ונחזור אליכם בהקדם</p>
 
-        <label>Your name
+      <form id="form" novalidate>
+        <div class="order-box">
+          <div class="order-box-head">
+            <strong>ההזמנה שלכם</strong>
+            <button type="button" class="link-btn" id="edit-cart">עריכת הסל</button>
+          </div>
+          <ul class="order-list" id="order-list"></ul>
+          <div class="order-total" id="order-total"></div>
+          <p class="gift-status" id="order-gift"></p>
+          <p class="order-empty" id="order-empty">הסל ריק כרגע. אפשר להוסיף צעצועים מהרשימה למעלה, או פשוט לשלוח לנו הודעה.</p>
+        </div>
+
+        <input type="checkbox" name="botcheck" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
+
+        <label>שם
           <input type="text" name="name" required autocomplete="name">
         </label>
-        <label>Phone
-          <input type="tel" name="phone" autocomplete="tel">
-        </label>
-        <label>Email
-          <input type="email" name="email" required autocomplete="email">
-        </label>
-        <label>Which toy?
-          <select name="toy" id="toy-select"></select>
-        </label>
-        <label>Message
-          <textarea name="message" rows="4"></textarea>
+        <div class="row">
+          <label>טלפון
+            <input type="tel" name="phone" autocomplete="tel" dir="ltr" inputmode="tel">
+          </label>
+          <label>אימייל
+            <input type="email" name="email" autocomplete="email" dir="ltr">
+          </label>
+        </div>
+        <label>הודעה
+          <textarea name="message" rows="3" placeholder="משהו שתרצו להוסיף? (לא חובה)"></textarea>
         </label>
 
-        <button type="submit" class="btn btn-send">Send ✨</button>
+        <p class="cash-note"><svg class="ico"><use href="#i-cash"/></svg> התשלום במזומן בלבד</p>
+        <button type="submit" class="btn btn-primary btn-send" id="send-btn">שליחת הזמנה</button>
         <p class="form-status" id="form-status" role="status"></p>
       </form>
 
-      <div class="thanks" id="thanks" hidden>
-        <div class="thanks-emoji">🎉</div>
-        <h3>Thank you!</h3>
-        <p>We got your message and will get back to you soon.</p>
-        <button type="button" class="btn" id="again">Send another message</button>
+      <div class="thanks" id="thanks" hidden tabindex="-1">
+        <svg class="thanks-unicorn" aria-hidden="true"><use href="#i-unicorn"/></svg>
+        <h3>תודה רבה!</h3>
+        <p>קיבלנו את ההזמנה שלכם ונחזור אליכם בקרוב.</p>
+        <p class="cash-note"><svg class="ico"><use href="#i-cash"/></svg> תזכורת: התשלום במזומן בלבד</p>
+        <button type="button" class="btn btn-soft" id="again">חזרה לצעצועים</button>
       </div>
     </section>
   </main>
 
-  <footer>Made with 💖 by Gefen Toys</footer>
+  <footer>
+    <p class="cash-note"><svg class="ico"><use href="#i-cash"/></svg> התשלום במזומן בלבד</p>
+    <p>נעשה באהבה <svg class="ico-heart" aria-hidden="true"><use href="#i-heart"/></svg> גפן טויז</p>
+  </footer>
 
-  <dialog class="modal" id="modal">
-    <button class="close" id="modal-close" aria-label="Close">✕</button>
+  <!-- Enlarged toy -->
+  <dialog class="modal" id="modal" aria-labelledby="modal-name">
+    <button class="icon-btn close" id="modal-close" type="button" aria-label="סגירה"><svg class="ico"><use href="#i-close"/></svg></button>
     <img id="modal-img" alt="">
     <h3 id="modal-name"></h3>
-    <span class="tag" id="modal-cat"></span>
-    <button class="btn btn-want" id="want">I want this toy! 🙋</button>
+    <p class="modal-meta"><span class="price price-lg" id="modal-price"></span> <span class="tag" id="modal-cat"></span></p>
+    <p class="modal-incart" id="modal-incart"></p>
+    <div class="modal-actions">
+      <button class="btn btn-primary" id="modal-add" type="button">
+        <svg class="ico"><use href="#i-heart"/></svg> הוספה לסל
+      </button>
+      <button class="btn btn-soft" id="modal-view-cart" type="button">לסל שלי</button>
+    </div>
+  </dialog>
+
+  <!-- Cart drawer -->
+  <dialog class="drawer" id="drawer" aria-labelledby="drawer-title">
+    <div class="drawer-head">
+      <h2 id="drawer-title"><svg class="ico"><use href="#i-cart"/></svg> הסל שלי</h2>
+      <button class="icon-btn" id="drawer-close" type="button" aria-label="סגירה"><svg class="ico"><use href="#i-close"/></svg></button>
+    </div>
+    <div class="cart-gift">
+      <p class="cart-gift-title"><svg class="ico"><use href="#i-gift"/></svg> <span>על כל רכישה מעל <b class="gift-amt">20 ₪</b> – הפתעה ושקית מעוצבת במתנה!</span></p>
+      <div class="gift-bar" id="gift-bar" role="progressbar" aria-label="התקדמות למתנה" aria-valuemin="0" aria-valuemax="20"><span id="gift-bar-fill"></span></div>
+      <p class="gift-status" id="cart-gift"></p>
+    </div>
+    <ul class="cart-list" id="cart-list"></ul>
+    <div class="cart-empty" id="cart-empty">
+      <svg class="cart-empty-unicorn" aria-hidden="true"><use href="#i-unicorn"/></svg>
+      <p>הסל עדיין ריק</p>
+      <button class="btn btn-soft" type="button" id="keep-shopping-empty">לצעצועים</button>
+    </div>
+    <div class="drawer-foot" id="drawer-foot">
+      <p class="cart-total" id="cart-total"></p>
+      <p class="cash-note"><svg class="ico"><use href="#i-cash"/></svg> התשלום במזומן בלבד</p>
+      <button class="btn btn-primary" type="button" id="checkout">להזמנה</button>
+      <button class="link-btn" type="button" id="keep-shopping">להמשיך לבחור</button>
+    </div>
   </dialog>
 
   <script src="toys.js"></script>
