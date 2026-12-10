@@ -40,7 +40,7 @@ h1, h2, h3, .btn, .filter, .logo { font-family: "Varela Round", "Rubik", sans-se
 .hero { position: relative; text-align: center; padding: 40px 16px 4px; max-width: 760px; margin: 0 auto; }
 .brand { display: inline-flex; align-items: center; gap: 12px; }
 .hero-unicorn { width: clamp(64px, 16vw, 96px); height: clamp(64px, 16vw, 96px); animation: float 4s ease-in-out infinite; }
-.logo { margin: 0; font-size: clamp(2.8rem, 11vw, 4.6rem); line-height: 1.05; font-weight: 400; }
+.logo { margin: 0; font-size: clamp(2rem, 8.5vw, 4rem); line-height: 1.05; font-weight: 400; }
 .logo-a {
   background: linear-gradient(90deg, #ee86b4, #b58ff0 55%, #7fb8ef);
   -webkit-background-clip: text; background-clip: text; color: transparent;
@@ -339,3 +339,10 @@ footer .cash-note { margin-bottom: 8px; }
 footer p { margin: 0; }
 .thanks .cash-note { margin-bottom: 16px; }
 .cart-item-row { display: flex; align-items: center; justify-content: space-between; gap: 8px; }
+
+/* keep the (longer) site name clear of the floating cart button on phones */
+@media (max-width: 560px) {
+  .hero { padding-top: 78px; }
+  .hero-heart.heart-a { top: 70px; }
+  .hero-heart.heart-b, .hero-sparkle { display: none; }
+}

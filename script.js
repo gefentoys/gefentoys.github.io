@@ -7,7 +7,7 @@
     ["#ffdbe9", "#f48fb8", "heart"],    // סקווישי
     ["#d3f5e7", "#5fc79c", "sparkle"],  // פידג'טים
     ["#d8ecff", "#6fb0ea", "bubbles"],  // פופ איט
-    ["#ffe4d3", "#f2a273", "dumpling"], // כופתאות
+    ["#ffe4d3", "#f2a273", "dumpling"], // דמפלינג
     ["#ebe0ff", "#b79cf2", "heart"],
   ];
   const styleOf = (cat) => {
@@ -69,7 +69,7 @@
   const giftText = () => giftOk()
     ? "מגיעה לכם הפתעה ושקית מעוצבת! 🎉"
     : `עוד ${fmt(GIFT - cartTotal())} ותקבלו הפתעה ושקית מעוצבת!`;
-  // readable order for the email, e.g. "2 × כופתת הפתעה כריש (15 ₪ ליח׳) = 30 ₪, 1 × קפיץ קשת (2 ₪ ליח׳) = 2 ₪"
+  // readable order for the email, e.g. "2 × דמפלינג הפתעה כריש (15 ₪ ליח׳) = 30 ₪, 1 × קפיץ קשת (2 ₪ ליח׳) = 2 ₪"
   const cartText = () => cartEntries().map(([t, q]) => {
     const p = priceOf(t);
     return p === null ? `${q} × ${t.name} (ללא מחיר)` : `${q} × ${t.name} (${fmt(p)} ליח׳) = ${fmt(p * q)}`;
@@ -310,8 +310,8 @@
     const n = cartCount();
     const payload = {
       access_key: "b0796e2b-578b-4fe0-8b1f-9e3f6c1a83e4",
-      subject: "הזמנה חדשה מגפן טויז",
-      from_name: "אתר גפן טויז",
+      subject: "הזמנה חדשה מהצעצועים של גפן",
+      from_name: "אתר הצעצועים של גפן",
       name,
       "טלפון": phone || "—",
       "הזמנה": n ? cartText() : "אין צעצועים בסל (הודעה בלבד)",

@@ -1,5 +1,5 @@
 /*
-  גפן טויז — רשימת הצעצועים
+  הצעצועים של גפן — רשימת הצעצועים
   --------------------------
   כדי להוסיף צעצוע:
     1. שימו את התמונה בתיקייה  images/  (למשל images/blue-dino.jpg)
@@ -15,13 +15,13 @@
 // מתנה: הפתעה ושקית מעוצבת בהזמנה מהסכום הזה ומעלה (בשקלים)
 const GIFT_THRESHOLD = 20;
 
-const CATEGORIES = ["סקווישי", "פידג'טים", "פופ איט", "כופתאות (סקווישי)"];
+const CATEGORIES = ["סקווישי", "פידג'טים", "פופ איט", "דמפלינג (סקווישי)"];
 
 const TOYS = [
-  { name: "כופתת הפתעה כריש",   category: "כופתאות (סקווישי)", image: "images/mystery-shark-dumpling.jpg", price: 15 },
+  { name: "דמפלינג הפתעה כריש",   category: "דמפלינג (סקווישי)", image: "images/mystery-shark-dumpling.jpg", price: 15 },
   { name: "תרנגולת אורביז",     category: "סקווישי",           image: "images/orbeez-chicken.jpg", price: 12 },
-  { name: "לחמניית דובי (קרם)", category: "סקווישי",           image: "images/milk-bun-bear-cream.jpg", price: 17 },
-  { name: "לחמניית דובי (פרה)", category: "סקווישי",           image: "images/milk-bun-bear-cow.jpg", price: 17 },
+  { name: "דונאט דובי (קרם)", category: "סקווישי",           image: "images/milk-bun-bear-cream.jpg", price: 17 },
+  { name: "דונאט דובי (פרה)", category: "סקווישי",           image: "images/milk-bun-bear-cow.jpg", price: 17 },
   { name: "חד־קרן נוצץ",        category: "סקווישי",           image: "images/sparkle-unicorn.jpg", price: 10 },
   { name: "עוגייה שמחה",        category: "סקווישי",           image: "images/happy-cookie.jpg", price: 10 },
   { name: "קפיץ קשת",           category: "פידג'טים",          image: "images/rainbow-spring.jpg", price: 2 },
