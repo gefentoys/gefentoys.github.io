@@ -1,0 +1,12 @@
+# keep private / local files out of this public repo
+.env
+.env.*
+*.local
+*.pem
+*.key
+.claude/
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+node_modules/
