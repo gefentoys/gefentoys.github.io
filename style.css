@@ -47,8 +47,7 @@ h1, h2, h3, .btn, .filter, .logo { font-family: "Varela Round", "Rubik", sans-se
 
 .hero-heart, .hero-sparkle { position: absolute; pointer-events: none; animation: float 5s ease-in-out infinite; }
 .hero-heart.heart-a { width: 22px; height: 22px; color: #f7b2cf; top: 34px; inset-inline-start: 10%; }
-.hero-heart.heart-b { width: 16px; height: 16px; color: #c7b2f5; top: 110px; inset-inline-end: 12%; animation-delay: -2s; }
-.hero-sparkle { width: 18px; height: 18px; color: #ffd98a; top: 46px; inset-inline-end: 18%; animation-delay: -1s; }
+.hero-sparkle { width: 18px; height: 18px; color: #ffd98a; top: 26px; inset-inline-end: 6%; animation-delay: -1s; }
 
 @keyframes float { 50% { transform: translateY(-7px); } }
 
@@ -340,5 +339,5 @@ footer p { margin: 0; }
 @media (max-width: 560px) {
   .hero { padding-top: 78px; }
   .hero-heart.heart-a { top: 70px; }
-  .hero-heart.heart-b, .hero-sparkle { display: none; }
+  .hero-sparkle { display: none; }
 }
