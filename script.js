@@ -69,7 +69,7 @@
   const giftText = () => giftOk()
     ? "מגיעה לכם הפתעה ושקית מעוצבת! 🎉"
     : `עוד ${fmt(GIFT - cartTotal())} ותקבלו הפתעה ושקית מעוצבת!`;
-  // readable order for the email, e.g. "2 × דמפלינג הפתעה כריש (15 ₪ ליח׳) = 30 ₪, 1 × קפיץ קשת (2 ₪ ליח׳) = 2 ₪"
+  // readable order for the email, e.g. "2 × דמפלינג מצא את הכריש (15 ₪ ליח׳) = 30 ₪, 1 × קפיץ מסולסל (2 ₪ ליח׳) = 2 ₪"
   const cartText = () => cartEntries().map(([t, q]) => {
     const p = priceOf(t);
     return p === null ? `${q} × ${t.name} (ללא מחיר)` : `${q} × ${t.name} (${fmt(p)} ליח׳) = ${fmt(p * q)}`;
