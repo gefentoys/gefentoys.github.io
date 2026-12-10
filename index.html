@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Gefen Toys</title>
+  <meta name="description" content="Gefen Toys — squishies, fidgets, pop its and dumplings!">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🧸</text></svg>">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@500;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="hero">
+    <h1 class="logo">
+      <span>G</span><span>e</span><span>f</span><span>e</span><span>n</span>
+      <span class="logo-word">Toys</span>
+    </h1>
+    <p class="tagline">Squishy, squeezy, poppy, fun! 🌈</p>
+  </header>
+
+  <main>
+    <nav class="filters" id="filters" aria-label="Toy categories"></nav>
+
+    <section class="grid" id="grid" aria-live="polite"></section>
+    <p class="empty" id="empty" hidden>New toys coming soon! 🎁</p>
+
+    <section class="contact" id="contact">
+      <h2>Want a toy? Send us a message! 💌</h2>
+      <form id="form" novalidate>
+        <input type="hidden" name="access_key" value="b0796e2b-578b-4fe0-8b1f-9e3f6c1a83e4">
+        <input type="hidden" name="subject" value="New message from Gefen Toys website">
+        <input type="hidden" name="from_name" value="Gefen Toys website">
+        <input type="checkbox" name="botcheck" class="hp" tabindex="-1" autocomplete="off">
+
+        <label>Your name
+          <input type="text" name="name" required autocomplete="name">
+        </label>
+        <label>Phone
+          <input type="tel" name="phone" autocomplete="tel">
+        </label>
+        <label>Email
+          <input type="email" name="email" required autocomplete="email">
+        </label>
+        <label>Which toy?
+          <select name="toy" id="toy-select"></select>
+        </label>
+        <label>Message
+          <textarea name="message" rows="4"></textarea>
+        </label>
+
+        <button type="submit" class="btn btn-send">Send ✨</button>
+        <p class="form-status" id="form-status" role="status"></p>
+      </form>
+
+      <div class="thanks" id="thanks" hidden>
+        <div class="thanks-emoji">🎉</div>
+        <h3>Thank you!</h3>
+        <p>We got your message and will get back to you soon.</p>
+        <button type="button" class="btn" id="again">Send another message</button>
+      </div>
+    </section>
+  </main>
+
+  <footer>Made with 💖 by Gefen Toys</footer>
+
+  <dialog class="modal" id="modal">
+    <button class="close" id="modal-close" aria-label="Close">✕</button>
+    <img id="modal-img" alt="">
+    <h3 id="modal-name"></h3>
+    <span class="tag" id="modal-cat"></span>
+    <button class="btn btn-want" id="want">I want this toy! 🙋</button>
+  </dialog>
+
+  <script src="toys.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
