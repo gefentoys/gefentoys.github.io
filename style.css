@@ -41,11 +41,7 @@ h1, h2, h3, .btn, .filter, .logo { font-family: "Varela Round", "Rubik", sans-se
 .brand { display: inline-flex; align-items: center; gap: 12px; }
 .hero-unicorn { width: clamp(64px, 16vw, 96px); height: clamp(64px, 16vw, 96px); animation: float 4s ease-in-out infinite; }
 .logo { margin: 0; font-size: clamp(2rem, 8.5vw, 4rem); line-height: 1.05; font-weight: 400; }
-.logo-a {
-  background: linear-gradient(90deg, #ee86b4, #b58ff0 55%, #7fb8ef);
-  -webkit-background-clip: text; background-clip: text; color: transparent;
-}
-.logo-b { color: var(--ink); }
+.logo, .logo-a, .logo-b { color: #000; }
 .tagline { margin: 6px 0 0; font-size: 1.2rem; color: var(--ink-soft); }
 .hero-rainbow { width: 64px; height: 40px; display: block; margin: 6px auto 0; }
 
